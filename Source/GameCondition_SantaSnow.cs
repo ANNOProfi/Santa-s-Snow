@@ -55,7 +55,7 @@ namespace SantaSnow
             {
                 for(int k=0; k< affectedMaps.Count; k++)
                 {
-                    this.overlays[j].TickOverlay(affectedMaps[k]);
+                    this.overlays[j].TickOverlay(affectedMaps[k], 1f);
                 }
             }
         }

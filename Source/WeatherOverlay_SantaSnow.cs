@@ -5,7 +5,7 @@ using UnityEngine;
 namespace SantaSnow
 {
     [StaticConstructorOnStartup]
-    public class WeatherOverlay_SantaSnow : SkyOverlay
+    public class WeatherOverlay_SantaSnow : WeatherOverlayDualPanner
     {
         public WeatherOverlay_SantaSnow()
         {
