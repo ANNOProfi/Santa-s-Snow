@@ -3,6 +3,7 @@
   <Excluded>
     <exclude>.git</exclude>
     <exclude>.vscode</exclude>
+    <exclude>About\.lastupdated</exclude>
     <exclude>About\PublishedFileId.txt</exclude>
     <exclude>SantaSnow.sln</exclude>
     <exclude>Source</exclude>

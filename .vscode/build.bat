@@ -1,7 +1,7 @@
 echo off
 
 REM remove unnecessary assemblies
-DEL .\*\Assemblies\*.*
+REM DEL .\*\Assemblies\*.*
 
 REM build dll
-dotnet build ./Source/Source
+REM dotnet build ./Source/Source
